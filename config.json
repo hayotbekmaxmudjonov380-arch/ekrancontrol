@@ -1,0 +1,35 @@
+{
+    "camera": {
+        "device_index": 0,
+        "resolution_width": 640,
+        "resolution_height": 480,
+        "fps": 30
+    },
+    "gesture": {
+        "detection_confidence": 0.7,
+        "tracking_confidence": 0.5,
+        "max_num_hands": 1
+    },
+    "mouse_control": {
+        "sensitivity": 3.0,
+        "smoothing": 0.5,
+        "click_delay_ms": 300,
+        "scroll_speed": 5,
+        "deadzone_radius": 15
+    },
+    "gestures": {
+        "move": {"enabled": true, "description": "Koʹrsatkich barmoq bilan harakatlanish"},
+        "left_click": {"enabled": true, "description": "Mushtayopgan qoʹl - chap klik"},
+        "right_click": {"enabled": true, "description": "Ikki barmoq - oʹng klik"},
+        "scroll_up": {"enabled": true, "description": "Kaft tepaga - tepaga skroll"},
+        "scroll_down": {"enabled": true, "description": "Kaft pastga - pastga skroll"},
+        "drag": {"enabled": true, "description": "Bosh barmoq + koʹrsatkich - ushlab koʹchirish"},
+        "double_click": {"enabled": true, "description": "Bosh barmoq + oʹrta barmoq - ikki marta bosish"},
+        "pause": {"enabled": true, "description": "Ochiq kaft - toʹxtatish"}
+    },
+    "ui": {
+        "show_preview": true,
+        "preview_opacity": 180,
+        "language": "uz"
+    }
+}
